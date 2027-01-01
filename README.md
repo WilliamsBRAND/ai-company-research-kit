@@ -1,4 +1,41 @@
-# ICP Analysis System
+# AI Company Research Kit
+
+Turn a company website and available public information into a structured, evidence-based research brief. Built for founders, marketers, sales professionals and anyone researching a company.
+
+## Quick start (no coding required)
+
+Open [the research prompt](prompts/company-research.md), copy it into ChatGPT, Claude or another AI assistant with browsing enabled, and provide a company URL. If browsing is unavailable, attach or paste source material. No separate API key is required for the prompt itself; your AI platform may require a subscription or usage credits.
+
+## Claude Code or Codex
+
+```bash
+git clone https://github.com/WilliamsBRAND/ai-company-research-kit.git
+cd ai-company-research-kit
+```
+
+Open the folder in Claude Code and run `/company-research example.com`, or open it in Codex and ask it to use the company-research skill to research your chosen domain. If skill discovery is unavailable, ask the assistant to read [the prompt](prompts/company-research.md) and follow it. Enable web access for public research. For offline research, explicitly request manual mode and supply documents.
+
+## What you get
+
+- Company overview and business model
+- Product, value proposition and use cases
+- Ideal customer profile and customer pain points
+- Positioning and messaging
+- Pricing, packaging and sales motion
+- Acquisition channels and customer journey
+- Competitors and differentiation
+- Growth hypotheses and experiments
+- Source ledger and unresolved questions
+
+The report separates observed evidence, inferred conclusions and unknown information. It does not claim to know private revenue, conversion rates or profitable customer segments.
+
+The default output is Markdown, readable in any browser or text editor. [See an illustrative example](examples/sample-brief.md).
+
+## Advanced ICP analysis
+
+The original Claude Code workflow remains available below for deeper prospect psychology, marketing strategy and funnel planning. It requires additional tooling for spreadsheet generation.
+
+## Original ICP Analysis System
 
 > Part of the [Marketing Toolkit](https://github.com/adridder?tab=repositories&q=topic%3Amarketing) — a series of open-source Claude Code projects for marketing research and strategy.
 
@@ -7,8 +44,8 @@ A self-contained [Claude Code](https://docs.anthropic.com/en/docs/claude-code) p
 ## Quick Start
 
 ```bash
-git clone https://github.com/adridder/ICP-Analysis.git
-cd ICP-Analysis
+git clone https://github.com/WilliamsBRAND/ai-company-research-kit.git
+cd ai-company-research-kit
 claude
 ```
 
@@ -125,6 +162,9 @@ All projects in the series share the `marketing` topic on GitHub. [Browse the fu
 
 Apache 2.0 — see [LICENSE](LICENSE)
 
-## Author
+## Original author and attribution
 
-[Alexander De Ridder](https://github.com/adridder)
+Adapted from the original ICP Analysis project by [Alexander De Ridder](https://github.com/adridder)
+
+
+Company research additions maintained by WilliamsBRAND. Original Apache 2.0 license retained.
