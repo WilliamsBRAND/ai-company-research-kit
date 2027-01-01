@@ -1,5 +1,16 @@
 # AI Company Research Kit
 
+## Featured resource: GTM Research Skill
+
+Analyze a company website and generate a structured six-part go-to-market brief: positioning, ICP, pain points, pricing and sales motion, differentiation, and growth opportunities.
+
+- **Claude Code:** copy the entire [gtm-research skill folder](.claude/skills/gtm-research) into your project's `.claude/skills/` directory, then run `/gtm-research example.com`.
+- **Codex:** copy the entire [skill folder](.agents/skills/gtm-research) into your project's `.agents/skills/` directory and ask Codex to use the gtm-research skill.
+- **ChatGPT or Claude Projects:** copy or upload the self-contained [GTM research prompt](prompts/gtm-research.md) as project instructions or a reference file, then provide a company URL. Enable browsing or supply source material.
+
+[Preview the structured report template](.claude/skills/gtm-research/references/report-template.md). Each report includes evidence citations, confidence levels for inferences and a source ledger. No separate API integration is required by the skill.
+
+
 Turn a company website and available public information into a structured, evidence-based research brief. Built for founders, marketers, sales professionals and anyone researching a company.
 
 ## Quick start (no coding required)
