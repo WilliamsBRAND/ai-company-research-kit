@@ -1,3 +1,7 @@
+# AI Company Research Kit
+
+For general company research use `.claude/skills/company-research/SKILL.md`. Default to cited Markdown, respect offline mode and distinguish observed, inferred and unknown findings. Use the original workflow below only for explicit advanced ICP and marketing execution requests.
+
 # ICP Analysis System
 
 This project is a self-contained ICP (Ideal Customer Profile) and competitor analysis system built on Claude Code. It researches any company and produces a professional spreadsheet with full prospect analysis, competitor analysis, product positioning, marketing strategy, and funnel design.
